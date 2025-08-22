@@ -1,0 +1,43 @@
+.card {
+  width: 400px;
+  height: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: background-color 0.5s ease;
+}
+
+.clicks {
+  color: white;
+  font-size: 20px;
+  margin: 0;
+}
+
+.title-color {
+  color: white;
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #f9f9f9;
+  color: #000000;
+  transition: background-color 0.3s ease;
+  outline: none;
+  box-shadow: none;
+}
+
+
+.btn:hover {
+  background-color: #d3d3d3;
+}
+
